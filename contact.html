@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Contact THATHA — product, brochure and programme enquiries</title>
-<meta name="description" content="Contact THATHA, get the brochure, discuss a government or enterprise-development programme, or start an investor conversation." />
+<title>Contact THATHA — rentals, advertising and programme enquiries</title>
+<meta name="description" content="Contact THATHA to rent a trading cart, book branded advertising space, plan an enterprise programme or start an investor conversation." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="THATHA" />
 <meta property="og:locale" content="en_ZA" />
 <meta property="og:title" content="Contact THATHA" />
-<meta property="og:description" content="Talk to THATHA, a brochure, a programme quotation or an investor conversation." />
+<meta property="og:description" content="Talk to THATHA about a cart rental, advertising campaign, programme quotation or investor conversation." />
 <meta property="og:image" content="assets/hero-cart.webp?v=20261105" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
@@ -30,7 +30,7 @@
     </a>
     <div class="nav-links" id="nav-links">
       <a href="index.html">Home</a>
-      <a href="products.html">Products</a>
+      <a href="products.html">Rentals</a>
       <a href="applications.html">Applications</a>
       <a href="government.html">Government</a>
       <a href="sponsor.html">Sponsor</a>
@@ -54,7 +54,7 @@
   <div class="wrap">
     <div class="crumb"><a href="index.html">Home</a><span class="sep">/</span>Contact</div>
     <h1>Let's talk trade</h1>
-    <p class="lead">Tell us what you need — a unit, a brochure, a programme quotation or the investor deck. We will reply with a practical next step rather than a brochure dump.</p>
+    <p class="lead">Tell us what you need — a cart rental, branded advertising space, a programme quotation or the investor deck. We will reply with a practical next step rather than a brochure dump.</p>
   </div>
 </header>
 
@@ -75,11 +75,12 @@
           <label class="field">
             <span>What is this about? <span class="req">*</span></span>
             <select name="interest" id="interest" required>
-              <option value="Product enquiry">Product enquiry</option>
+              <option value="Rental">Cart rental</option>
+              <option value="Advertising">Advertising space on a cart</option>
               <option value="Brochure">Get the brochure</option>
-              <option value="Basic">THATHA Basic enquiry</option>
-              <option value="Plus">THATHA Plus enquiry</option>
-              <option value="Pro">THATHA Pro enquiry</option>
+              <option value="Basic">Rent THATHA Basic</option>
+              <option value="Plus">Rent THATHA Plus</option>
+              <option value="Pro">Rent THATHA Pro</option>
               <option value="Programme">Government / enterprise programme</option>
               <option value="Sponsor">Sponsor a trader or campaign</option>
               <option value="Partnership">Partnership or distribution</option>
@@ -128,7 +129,7 @@
               </select>
             </label>
             <label class="field">
-              <span>Units needed</span>
+              <span>Carts needed</span>
               <select name="units">
                 <option value="">Select…</option>
                 <option>Just one</option>
@@ -141,9 +142,28 @@
             </label>
           </div>
 
+          <div class="field-row">
+            <label class="field">
+              <span>Rental period</span>
+              <select name="rental_period">
+                <option value="">Select…</option>
+                <option>One day</option>
+                <option>Weekend / event</option>
+                <option>One week</option>
+                <option>One month</option>
+                <option>Longer programme</option>
+                <option>Not sure yet</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Preferred start date</span>
+              <input type="date" name="start_date" />
+            </label>
+          </div>
+
           <label class="field">
             <span>Tell us more</span>
-            <textarea name="message" placeholder="What do you want to trade, or what does your programme need to achieve?"></textarea>
+            <textarea name="message" placeholder="What do you want to trade, where will the cart be used, or what should the campaign achieve?"></textarea>
           </label>
 
           <label class="check">
@@ -193,12 +213,12 @@
       <h2>Common questions</h2>
     </div>
     <details class="faq">
-      <summary>Can I buy a unit today?</summary>
-      <p>Not yet. THATHA is at pre-production stage — the design and range are defined, but units are not in manufacture. Register your interest and we will come back to you when the first production run is scheduled.</p>
+      <summary>Can I rent a cart?</summary>
+      <p>Yes — submit the dates, location, number of carts and intended use. Availability and the final rental scope are confirmed against each enquiry.</p>
     </details>
     <details class="faq">
-      <summary>Are the prices on this site final?</summary>
-      <p>No. Every price shown is an indicative planning target pending prototype sign-off, bill-of-materials costing and manufacturer quotation. A binding price needs a formal quotation.</p>
+      <summary>How is a rental quoted?</summary>
+      <p>The quote is tailored to the cart format, modules, number of carts, rental period, location, transport, branding and support required.</p>
     </details>
     <details class="faq">
       <summary>Do you deliver outside South Africa?</summary>
@@ -209,8 +229,8 @@
       <p>Choose “Government / enterprise programme” above and tell us the budget, site and beneficiary count. See the <a href="government.html" style="color:var(--orange);font-weight:600">programmes page</a> for what a rollout includes.</p>
     </details>
     <details class="faq">
-      <summary>Can I advertise on THATHA units?</summary>
-      <p>Yes — detachable sponsor panels are designed into every unit. This becomes available once units are deployed; choose “Partnership or distribution” and we will keep you posted.</p>
+      <summary>Can I advertise on THATHA carts?</summary>
+      <p>Yes. Detachable panels turn a single cart or rental fleet into branded ad space for events, activations and high-footfall trading locations. Choose “Advertising space on a cart” above.</p>
     </details>
   </div>
 </section>
@@ -229,10 +249,10 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <img src="assets/logo/lockup-white.webp" alt="THATHA" width="900" height="261" />
-        <p>Take your trade further. Affordable, portable, modular trading infrastructure — being developed for manufacture and assembly in South Africa.</p>
+        <p>Take your trade further. Portable, modular trading carts for rental, events, advertising and enterprise programmes in South Africa.</p>
       </div>
       <div>
-        <h4>Products</h4>
+        <h4>Rentals</h4>
         <ul>
           <li><a href="products.html#basic">THATHA Basic</a></li>
           <li><a href="products.html#plus">THATHA Plus</a></li>
